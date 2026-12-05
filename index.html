@@ -1,0 +1,1379 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0D1B2A">
+<title>Nuestros Dos Meses ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Great+Vibes&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --green: #0D1B2A;
+    --green-light: #1B4332;
+    --green-soft: #1B4332;
+    --gold: #D4AF37;
+    --gold-light: #D4AF37;
+    --cream: #F5F1E8;
+    --text: #F5F1E8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background:
+        radial-gradient(circle at 20% 10%, rgba(212,175,55,.10), transparent 30%),
+        radial-gradient(circle at 80% 80%, rgba(27,67,50,.5), transparent 35%),
+        var(--green);
+    color: var(--text);
+    font-family: 'Lora', serif;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: .15;
+    z-index: -1;
+    background-image:
+        radial-gradient(#D4AF37 1px, transparent 1px);
+    background-size: 45px 45px;
+}
+
+section {
+    padding: 75px 20px;
+}
+
+.container {
+    max-width: 1050px;
+    margin: auto;
+}
+
+.gold {
+    color: var(--gold-light);
+}
+
+.script {
+    font-family: 'Great Vibes', cursive;
+}
+
+.section-title {
+    font-family: 'Great Vibes', cursive;
+    color: var(--gold-light);
+    font-size: clamp(2.8rem, 7vw, 4.5rem);
+    text-align: center;
+    margin-bottom: 15px;
+    font-weight: 400;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #C7B7A3;
+    font-size: .95rem;
+    line-height: 1.8;
+    margin-bottom: 45px;
+}
+
+.ornament {
+    text-align: center;
+    color: var(--gold);
+    letter-spacing: 12px;
+    margin: 20px 0;
+}
+
+/* PORTADA */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    position: relative;
+}
+
+.hero-content {
+    max-width: 850px;
+    animation: appear 1.5s ease;
+}
+
+.eyebrow {
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-size: .75rem;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(4.5rem, 13vw, 8.5rem);
+    line-height: 1.1;
+    color: var(--gold-light);
+    font-weight: 400;
+    text-shadow: 0 5px 30px rgba(212,175,55,.2);
+}
+
+.hero h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(1.6rem, 5vw, 2.7rem);
+    font-weight: 400;
+    margin-top: 10px;
+}
+
+.hero-description {
+    max-width: 620px;
+    margin: 30px auto;
+    line-height: 2;
+    color: #F5F1E8;
+    font-size: 1rem;
+}
+
+.hero-date {
+    color: var(--gold-light);
+    letter-spacing: 3px;
+    font-size: .85rem;
+    margin-top: 30px;
+}
+
+.scroll {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: var(--gold);
+    font-size: .8rem;
+    letter-spacing: 3px;
+    animation: float 2s infinite;
+}
+
+/* CONTADOR */
+
+.counter-section {
+    background: linear-gradient(135deg, rgba(27,67,50,.6), rgba(13,27,42,.8));
+    border-top: 1px solid rgba(212,175,55,.2);
+    border-bottom: 1px solid rgba(212,175,55,.2);
+}
+
+.counter-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 40px;
+}
+
+.counter-item {
+    text-align: center;
+    padding: 25px 10px;
+    border: 1px solid rgba(212,175,55,.3);
+    border-radius: 12px;
+    background: rgba(255,255,255,.025);
+}
+
+.counter-number {
+    font-family: 'Dancing Script', cursive;
+    color: var(--gold-light);
+    font-size: clamp(2.5rem, 6vw, 4rem);
+}
+
+.counter-label {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: .7rem;
+    color: #C7B7A3;
+    margin-top: 8px;
+}
+
+.counter-message {
+    text-align: center;
+    margin-top: 35px;
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.8rem;
+    color: var(--gold-light);
+}
+
+/* FRASE */
+
+.quote-section {
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.quote-mark {
+    font-family: 'Great Vibes', cursive;
+    color: var(--gold);
+    font-size: 5rem;
+    line-height: .8;
+}
+
+.quote-text {
+    font-family: 'Dancing Script', cursive;
+    color: var(--cream);
+    font-size: clamp(2rem, 5vw, 3.3rem);
+    max-width: 850px;
+    margin: 20px auto;
+    line-height: 1.5;
+}
+
+.quote-author {
+    color: var(--gold);
+    letter-spacing: 3px;
+    font-size: .75rem;
+    margin-top: 25px;
+}
+
+/* MUSICA */
+
+.music-section {
+    background: rgba(0,0,0,.13);
+}
+
+.music-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 35px;
+    border: 1px solid rgba(212,175,55,.35);
+    border-radius: 20px;
+    background: linear-gradient(145deg, #1B4332, #0D1B2A);
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0,0,0,.2);
+}
+
+.vinyl {
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    margin: 0 auto 30px;
+    background:
+        radial-gradient(circle, #D4AF37 0 8px, #0D1B2A 9px 17px, transparent 18px),
+        repeating-radial-gradient(circle, #0D1B2A 0 3px, #050b12 4px 6px);
+    border: 5px solid #1B4332;
+    box-shadow: 0 0 30px rgba(0,0,0,.4);
+    position: relative;
+}
+
+.vinyl::after {
+    content: "♥";
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    color: #D4AF37;
+    font-size: 20px;
+}
+
+.vinyl.playing {
+    animation: rotate 4s linear infinite;
+}
+
+.music-title {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2rem;
+    color: var(--gold-light);
+    margin-bottom: 8px;
+}
+
+.music-description {
+    color: #C7B7A3;
+    font-size: .9rem;
+    margin-bottom: 25px;
+}
+
+.music-controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold-light);
+    padding: 12px 23px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-family: 'Lora', serif;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: var(--gold);
+    color: var(--green);
+}
+
+.file-label {
+    display: inline-block;
+    cursor: pointer;
+}
+
+input[type="file"] {
+    display: none;
+}
+
+#musicStatus {
+    display: block;
+    margin-top: 20px;
+    color: #C7B7A3;
+    font-size: .8rem;
+}
+
+/* ALBUM */
+
+.album-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.polaroid {
+    background: #F5F1E8;
+    padding: 12px 12px 25px;
+    transform: rotate(-1deg);
+    box-shadow: 0 10px 25px rgba(0,0,0,.3);
+    transition: .4s;
+    color: #0D1B2A;
+}
+
+.polaroid:nth-child(even) {
+    transform: rotate(1.5deg);
+}
+
+.polaroid:hover {
+    transform: translateY(-8px) rotate(0);
+}
+
+.photo-area {
+    height: 240px;
+    background: #C7B7A3;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.photo-area img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+}
+
+.photo-placeholder {
+    text-align: center;
+    color: #0D1B2A;
+    padding: 15px;
+    font-size: .9rem;
+}
+
+.photo-placeholder span {
+    display: block;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.photo-upload {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    background: rgba(13,27,42,.85);
+    color: white;
+    padding: 7px 11px;
+    font-size: .7rem;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.polaroid-caption {
+    text-align: center;
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.35rem;
+    margin-top: 15px;
+    color: #1B4332;
+    outline: none;
+    min-height: 25px;
+}
+
+/* LINEA DEL TIEMPO */
+
+.timeline {
+    max-width: 750px;
+    margin: auto;
+    position: relative;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 20px;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: var(--gold);
+}
+
+.timeline-item {
+    position: relative;
+    padding: 0 0 40px 65px;
+}
+
+.timeline-item::before {
+    content: "♥";
+    position: absolute;
+    left: 10px;
+    top: 0;
+    color: var(--gold);
+    background: var(--green);
+    font-size: 1.3rem;
+}
+
+.timeline-date {
+    color: var(--gold);
+    font-size: .75rem;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.timeline-title {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.8rem;
+    color: var(--gold-light);
+    margin-bottom: 8px;
+}
+
+.timeline-text {
+    line-height: 1.9;
+    color: #F5F1E8;
+    font-size: .9rem;
+}
+
+/* CARTA */
+
+.letter-section {
+    background: rgba(0,0,0,.13);
+}
+
+.letter {
+    max-width: 800px;
+    margin: auto;
+    padding: clamp(25px, 6vw, 60px);
+    background: #F5F1E8;
+    color: #0D1B2A;
+    border-radius: 3px;
+    box-shadow: 0 20px 60px rgba(0,0,0,.25);
+    position: relative;
+}
+
+.letter::before {
+    content: "♥";
+    position: absolute;
+    top: 15px;
+    right: 22px;
+    color: #D4AF37;
+    font-size: 1.5rem;
+}
+
+.letter-heading {
+    font-family: 'Great Vibes', cursive;
+    color: #1B4332;
+    font-size: 3.3rem;
+    margin-bottom: 25px;
+}
+
+.letter p {
+    line-height: 2;
+    font-size: .95rem;
+    margin-bottom: 18px;
+}
+
+.letter-signature {
+    text-align: right;
+    font-family: 'Great Vibes', cursive;
+    color: #1B4332;
+    font-size: 2.5rem;
+    margin-top: 35px;
+}
+
+/* FINAL */
+
+.final-section {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.final-heart {
+    font-size: 3rem;
+    color: var(--gold);
+    animation: heartbeat 1.5s infinite;
+}
+
+.final-message {
+    font-family: 'Great Vibes', cursive;
+    color: var(--gold-light);
+    font-size: clamp(3rem, 8vw, 5rem);
+    margin: 25px 0;
+}
+
+.final-description {
+    max-width: 650px;
+    margin: auto;
+    color: #F5F1E8;
+    line-height: 2;
+}
+
+/* BOTONES */
+
+.save-container {
+    text-align: center;
+    padding: 30px 20px 70px;
+}
+
+.save-btn {
+    background: var(--gold);
+    color: var(--green);
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-family: 'Lora', serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.save-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(212,175,55,.2);
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid rgba(212,175,55,.2);
+    color: #C7B7A3;
+    font-size: .75rem;
+    letter-spacing: 2px;
+}
+
+/* CORAZONES */
+
+.floating-heart {
+    position: fixed;
+    bottom: -30px;
+    pointer-events: none;
+    color: var(--gold);
+    opacity: .6;
+    z-index: 10;
+    animation: rise 7s linear forwards;
+}
+
+@keyframes rise {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes rotate {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes float {
+    50% { transform: translate(-50%, -10px); }
+}
+
+@keyframes heartbeat {
+    50% { transform: scale(1.2); }
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media(max-width: 750px) {
+    section {
+        padding: 60px 18px;
+    }
+
+    .counter-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .album-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .photo-area {
+        height: 180px;
+    }
+
+    .music-card {
+        padding: 25px 15px;
+    }
+}
+
+@media(max-width: 420px) {
+    .album-grid {
+        grid-template-columns: 1fr;
+        max-width: 310px;
+        margin: auto;
+    }
+
+    .photo-area {
+        height: 260px;
+    }
+}
+
+@media print {
+    .save-container,
+    .scroll,
+    .photo-upload,
+    .music-controls {
+        display: none !important;
+    }
+
+    body {
+        background: #0D1B2A !important;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+}
+
+/* Alternancia de la paleta */
+.counter-section { background: #1B4332; }
+.counter-section .timeline-item::before { background: #1B4332; }
+.polaroid-caption, .letter-heading, .letter-signature { color: #1B4332; }
+
+/* ===== Romance ===== */
+#intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;text-align:center;background:radial-gradient(circle,#1B4332,#0D1B2A 70%);transition:opacity 1s,visibility 1s}
+#intro.hide{opacity:0;visibility:hidden}
+.envelope{border:1px solid #D4AF37;outline:1px solid #D4AF37;outline-offset:8px;padding:45px 25px;width:min(380px,100%)}
+.envelope h2{font:400 3.5rem 'Great Vibes',cursive;color:#D4AF37;margin-bottom:25px}
+.intro-rose svg{width:130px;animation:heartbeat 2.4s ease-in-out infinite}
+.roses{display:flex;justify-content:center;align-items:center;gap:8px;margin:20px 0}
+.roses svg{width:38px}.roses svg:nth-child(2){width:62px}
+.hero{background:radial-gradient(ellipse at center,rgba(27,67,50,.8),transparent 70%)}
+.section-title,.hero h1,.final-message{text-shadow:0 0 24px rgba(212,175,55,.45)}
+.letter{border:1px solid #D4AF37;outline:8px double #C7B7A3;outline-offset:6px}
+.photo-area{background:linear-gradient(135deg,#F5F1E8,#C7B7A3)}
+.photo-area img{position:absolute;inset:0;z-index:1}
+.polaroid::before{content:"♥";display:block;text-align:center;color:#D4AF37;line-height:1;margin:-4px 0 6px}
+/* ===== Tocadiscos ===== */
+.deck{position:relative;width:min(320px,100%);aspect-ratio:1;margin:0 auto 25px;container-type:inline-size}
+.disc{position:absolute;left:2%;top:6%;width:90%;aspect-ratio:1;border-radius:50%;cursor:pointer;box-shadow:0 18px 40px rgba(0,0,0,.65),0 0 0 3px #D4AF37,0 0 45px rgba(212,175,55,.35)}
+.spin{position:absolute;inset:0;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,transparent 0 49%,rgba(212,175,55,.35) 49.5%,transparent 50.5%),repeating-radial-gradient(circle,#050608 0 2px,#1d2128 3px,#090b0f 4px);animation:rotate 4s linear infinite paused}
+.label{position:relative;width:42%;aspect-ratio:1;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:radial-gradient(circle,#1B4332 55%,#0D1B2A);border:3px solid #D4AF37}
+.label span{color:#D4AF37;font-size:2.4rem;transform:translateY(-24px)}
+.label img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}
+.shine{position:absolute;inset:0;border-radius:50%;pointer-events:none;background:conic-gradient(from 20deg,transparent,rgba(245,241,232,.2) 35deg,transparent 75deg 180deg,rgba(245,241,232,.14) 215deg,transparent 255deg);-webkit-mask:radial-gradient(circle,transparent 21%,#000 22%);mask:radial-gradient(circle,transparent 21%,#000 22%)}
+.pin{position:absolute;left:50%;top:50%;width:12px;height:12px;margin:-6px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#F5F1E8,#D4AF37 55%,#6b5518)}
+.arm{position:absolute;right:5%;top:5%;width:2.4cqw;height:58cqw;border-radius:9px;background:linear-gradient(90deg,#8d7426,#F5F1E8,#D4AF37);transform-origin:50% 0;transform:rotate(-8deg);transition:transform 1s;pointer-events:none;box-shadow:4px 8px 10px rgba(0,0,0,.4)}
+.arm::before{content:"";position:absolute;left:50%;top:-5cqw;width:11cqw;height:11cqw;margin-left:-5.5cqw;border-radius:50%;background:radial-gradient(circle,#F5F1E8 12%,#D4AF37 14% 55%,#1B4332 58%);border:1px solid #D4AF37}
+.arm::after{content:"";position:absolute;left:50%;bottom:-6cqw;width:7cqw;height:10cqw;margin-left:-3.5cqw;border-radius:4px;background:linear-gradient(#C7B7A3,#D4AF37)}
+.playing .spin{animation-play-state:running}
+.playing .arm{transform:rotate(24deg)}
+#bar{width:100%;accent-color:#D4AF37}
+.times{display:flex;justify-content:space-between;font-size:.75rem;color:#C7B7A3;margin-bottom:15px}
+.album-grid{display:flex;flex-wrap:wrap;justify-content:center}
+.album-grid .polaroid{width:calc((100% - 50px)/3)}
+@media(max-width:750px){.album-grid .polaroid{width:calc((100% - 15px)/2)}}
+@media(max-width:420px){.album-grid .polaroid{width:100%}}
+
+/* ===== Optimización para celulares ===== */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{-webkit-tap-highlight-color:transparent;overflow-wrap:break-word}
+body.locked{overflow:hidden}
+html{overflow-x:hidden}
+.floating-heart{left:0;max-width:30px;overflow:hidden}
+.hero{min-height:100vh;min-height:100svh}
+#intro{overflow-y:auto}
+.envelope{margin:auto}
+.btn,.save-btn{min-height:48px;touch-action:manipulation}
+#bar{height:32px;touch-action:manipulation}
+.disc{touch-action:manipulation}
+@media(max-width:750px){
+  section{padding:48px max(18px,env(safe-area-inset-right)) 48px max(18px,env(safe-area-inset-left))}
+  .hero{padding-top:32px;padding-bottom:80px}
+  .eyebrow{letter-spacing:3px;margin-bottom:18px;line-height:1.8}
+  .hero h1{font-size:clamp(3.4rem,17vw,5.5rem);line-height:1.15}
+  .hero h2{font-size:1.5rem}
+  .hero-description{margin:18px auto;line-height:1.8;font-size:.95rem}
+  .hero-date{margin-top:16px}
+  .scroll{width:100%;text-align:center;font-size:.68rem;letter-spacing:2px;bottom:calc(20px + env(safe-area-inset-bottom))}
+  .section-title{font-size:clamp(2.5rem,11vw,3.4rem);line-height:1.2}
+  .section-subtitle{margin-bottom:28px}
+  .counter-grid{gap:10px;margin-top:20px}
+  .counter-item{padding:16px 6px}
+  .quote-section{padding-top:56px;padding-bottom:56px}
+  .quote-text{font-size:1.7rem}
+  .music-card{padding:22px 16px}
+  .deck{width:min(290px,100%)}
+  #playBtn{width:100%}
+  .timeline::before{left:9px}
+  .timeline-item{padding:0 0 32px 36px}
+  .timeline-item::before{left:0}
+  .timeline-text{font-size:.95rem}
+  .letter{padding:30px 20px;margin:0 6px}
+  .letter p{font-size:1rem;line-height:1.85}
+  .letter-heading{font-size:2.8rem}
+  .letter-signature{font-size:2.1rem}
+  .final-section{padding-top:60px;padding-bottom:60px}
+  .final-message{font-size:2.9rem;line-height:1.25}
+  footer{padding:24px 16px calc(24px + env(safe-area-inset-bottom));line-height:2}
+}
+/* álbum: dos columnas en celular */
+@media(max-width:750px){
+  .album-grid{gap:14px 10px}
+  .album-grid .polaroid{width:calc((100% - 10px)/2);max-width:none;padding:7px 7px 12px}
+  .album-grid{max-width:520px;margin:auto}
+  .photo-area{height:auto;aspect-ratio:4/5}
+  .photo-placeholder{font-size:.75rem;padding:8px}
+  .polaroid-caption{font-size:1.08rem;line-height:1.3;margin-top:9px}
+}
+/* muy angostos: una columna */
+@media(max-width:339px){
+  .album-grid .polaroid{width:100%}
+}
+@media(hover:none){
+  .polaroid:hover{transform:rotate(-1deg)}
+  .polaroid:nth-child(even):hover{transform:rotate(1.5deg)}
+  .btn:hover{background:transparent;color:var(--gold)}
+}
+/* celular en horizontal */
+@media(max-height:500px) and (orientation:landscape){
+  .scroll{display:none}
+  .hero{padding-bottom:32px}
+  .envelope{padding:20px}
+  .intro-rose svg{width:70px}
+  .envelope h2{font-size:2.4rem;margin-bottom:12px}
+  .envelope .eyebrow{margin-bottom:8px}
+}
+@media(prefers-reduced-motion:reduce){
+  .floating-heart{display:none}
+  .hero-content,.scroll,.intro-rose svg,.final-heart{animation:none}
+}
+</style>
+</head>
+
+<body class="locked">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="rosa" viewBox="0 0 100 100"><g fill="#1B4332" stroke="#D4AF37"><path d="M50 72Q15 100 4 70Q30 55 50 72ZM50 72Q85 100 96 70Q70 55 50 72Z"/></g><circle cx="50" cy="45" r="32" fill="#C7B7A3" stroke="#D4AF37" stroke-width="2"/><g fill="none" stroke="#1B4332" stroke-width="2.5" stroke-linecap="round"><path d="M24 44Q28 72 54 70Q78 66 76 42"/><path d="M30 34Q50 12 70 32Q74 56 52 60Q34 58 36 42"/><path d="M42 36Q58 28 62 42Q60 52 50 50Q43 46 49 41"/></g></symbol></svg>
+
+<div id="intro">
+    <div class="envelope">
+        <p class="eyebrow">Tengo algo para ti</p>
+        <div class="intro-rose"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#rosa"/></svg></div>
+        <h2>Para mi amor</h2>
+        <button class="save-btn" id="openBtn" type="button">♥ Abrir mi carta</button>
+    </div>
+</div>
+
+<!-- PORTADA -->
+<section class="hero">
+    <div class="hero-content">
+        <div class="eyebrow">Una historia que apenas comienza</div>
+
+        <h1>Nuestros Dos Meses</h1>
+
+        <h2>Dos corazones, una misma historia ❤️</h2>
+
+        <div class="roses"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#rosa"/></svg><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#rosa"/></svg><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#rosa"/></svg></div>
+
+        <p class="hero-description">
+            No importa cuántos kilómetros haya entre nosotros,
+            porque desde que llegaste a mi vida encontré a alguien
+            con quien quiero compartir mis días, mis sueños
+            y todo lo bonito que todavía nos espera.
+        </p>
+
+        <div class="hero-date">08 DE OCTUBRE · 2026</div>
+    </div>
+
+    <div class="scroll">DESLIZA PARA DESCUBRIR ↓</div>
+</section>
+
+<!-- CONTADOR -->
+<section class="counter-section">
+    <div class="container">
+        <h2 class="section-title">Nuestro tiempo juntos</h2>
+
+        <p class="section-subtitle">
+            Desde aquel día en que comenzó esta historia...
+        </p>
+
+        <div class="counter-grid">
+            <div class="counter-item">
+                <div class="counter-number" id="days">00</div>
+                <div class="counter-label">Días</div>
+            </div>
+
+            <div class="counter-item">
+                <div class="counter-number" id="hours">00</div>
+                <div class="counter-label">Horas</div>
+            </div>
+
+            <div class="counter-item">
+                <div class="counter-number" id="minutes">00</div>
+                <div class="counter-label">Minutos</div>
+            </div>
+
+            <div class="counter-item">
+                <div class="counter-number" id="seconds">00</div>
+                <div class="counter-label">Segundos</div>
+            </div>
+        </div>
+
+        <div class="counter-message">
+            Y cada segundo, te volvería a elegir.
+        </div>
+    </div>
+</section>
+
+<!-- FRASE PRINCIPAL -->
+<section class="quote-section">
+    <div class="container">
+        <div class="quote-mark">“</div>
+
+        <p class="quote-text">
+            No estamos en el mismo lugar, pero estamos en la misma historia.
+            Y si tuviera que volver a elegir, volvería a elegirte a ti,
+            sin importar los kilómetros que nos separen.
+        </p>
+
+        <div class="quote-author">TÚ Y YO · SIEMPRE</div>
+    </div>
+</section>
+
+<!-- MUSICA -->
+<section class="music-section">
+    <div class="container">
+        <h2 class="section-title">Nuestra Alabanza</h2>
+        <p class="section-subtitle">Porque hay canciones que nos hacen sentir cerca,<br>incluso cuando estamos lejos.</p>
+        <div class="music-card" id="player">
+            <div class="deck">
+                <div class="disc" id="disc" role="button" tabindex="0" aria-label="Reproducir o pausar">
+                    <div class="spin">
+                        <div class="label"><span>♥</span><img data-foto="portada" alt=""></div>
+                    </div>
+                    <div class="shine"></div><div class="pin"></div>
+                </div>
+                <div class="arm"></div>
+            </div>
+            <div class="music-title">Una Alabanza para nosotros</div>
+            <p class="music-description">Cada nota me recuerda a ti ❤️</p>
+            <input type="range" id="bar" value="0" min="0" max="1000" aria-label="Avance de la canción">
+            <div class="times"><span id="now">0:00</span><span id="total">0:00</span></div>
+            <button class="btn" id="playBtn" type="button">▶ Reproducir</button>
+            <span id="musicStatus">Toca el disco para escucharla.</span>
+            <audio id="audio" src="musica/cancion.mp3" preload="metadata" loop></audio>
+        </div>
+    </div>
+</section>
+
+
+<!-- ALBUM -->
+<section>
+    <div class="container">
+        <div class="roses"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#rosa"/></svg><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#rosa"/></svg><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#rosa"/></svg></div>
+        <h2 class="section-title">Nuestros recuerdos</h2>
+
+        <p class="section-subtitle">
+            Catorce espacios para guardar momentos que siempre
+            tendrán un lugar especial en nuestra historia.
+        </p>
+
+        <div class="album-grid">
+
+            <div class="polaroid">
+                <div class="photo-area">
+                    <img data-foto="foto1" alt="Nuestro recuerdo 1">
+                    <div class="photo-placeholder">
+                        <span>♡</span>
+                        Nuestro primer recuerdo
+                    </div>
+                </div>
+                <div class="polaroid-caption">
+                    El comienzo de algo bonito...
+                </div>
+            </div>
+
+            <div class="polaroid">
+                <div class="photo-area">
+                    <img data-foto="foto2" alt="Nuestro recuerdo 2">
+                    <div class="photo-placeholder">
+                        <span>♡</span>
+                        Una sonrisa para recordar
+                    </div>
+                </div>
+                <div class="polaroid-caption">
+                    Tu sonrisa es mi favorita.
+                </div>
+            </div>
+
+            <div class="polaroid">
+                <div class="photo-area">
+                    <img data-foto="foto3" alt="Nuestro recuerdo 3">
+                    <div class="photo-placeholder">
+                        <span>♡</span>
+                        Un momento especial
+                    </div>
+                </div>
+                <div class="polaroid-caption">
+                    Aunque lejos, siempre juntos.
+                </div>
+            </div>
+
+            <div class="polaroid">
+                <div class="photo-area">
+                    <img data-foto="foto4" alt="Nuestro recuerdo 4">
+                    <div class="photo-placeholder">
+                        <span>♡</span>
+                        Algo que nunca olvidaré
+                    </div>
+                </div>
+                <div class="polaroid-caption">
+                    Un recuerdo que guardo con amor.
+                </div>
+            </div>
+
+            <div class="polaroid">
+                <div class="photo-area">
+                    <img data-foto="foto5" alt="Nuestro recuerdo 5">
+                    <div class="photo-placeholder">
+                        <span>♡</span>
+                        Un pedacito de nosotros
+                    </div>
+                </div>
+                <div class="polaroid-caption">
+                    Mi lugar favorito también eres tú.
+                </div>
+            </div>
+
+            <div class="polaroid">
+                <div class="photo-area">
+                    <img data-foto="foto6" alt="Nuestro recuerdo 6">
+                    <div class="photo-placeholder">
+                        <span>♡</span>
+                        Muchos recuerdos por crear
+                    </div>
+                </div>
+                <div class="polaroid-caption">
+                    Lo mejor todavía está por venir.
+                </div>
+            </div>
+
+                    <div class="polaroid">
+                <div class="photo-area">
+                    <img data-foto="foto7" alt="Nuestro recuerdo 7">
+                    <div class="photo-placeholder">
+                        <span>♡</span>
+                        Un día para atesorar
+                    </div>
+                </div>
+                <div class="polaroid-caption">
+                    Cada día contigo cuenta.
+                </div>
+            </div>
+
+            <div class="polaroid">
+                <div class="photo-area">
+                    <img data-foto="foto8" alt="Nuestro recuerdo 8">
+                    <div class="photo-placeholder">
+                        <span>♡</span>
+                        Nuestras risas
+                    </div>
+                </div>
+                <div class="polaroid-caption">
+                    Contigo todo es más divertido.
+                </div>
+            </div>
+
+            <div class="polaroid">
+                <div class="photo-area">
+                    <img data-foto="foto9" alt="Nuestro recuerdo 9">
+                    <div class="photo-placeholder">
+                        <span>♡</span>
+                        Pensando en ti
+                    </div>
+                </div>
+                <div class="polaroid-caption">
+                    Siempre estás en mi mente.
+                </div>
+            </div>
+
+            <div class="polaroid">
+                <div class="photo-area">
+                    <img data-foto="foto10" alt="Nuestro recuerdo 10">
+                    <div class="photo-placeholder">
+                        <span>♡</span>
+                        Una llamada especial
+                    </div>
+                </div>
+                <div class="polaroid-caption">
+                    Tu voz me hace sentir en casa.
+                </div>
+            </div>
+
+            <div class="polaroid">
+                <div class="photo-area">
+                    <img data-foto="foto11" alt="Nuestro recuerdo 11">
+                    <div class="photo-placeholder">
+                        <span>♡</span>
+                        Detalles que enamoran
+                    </div>
+                </div>
+                <div class="polaroid-caption">
+                    Lo pequeño contigo es enorme.
+                </div>
+            </div>
+
+            <div class="polaroid">
+                <div class="photo-area">
+                    <img data-foto="foto12" alt="Nuestro recuerdo 12">
+                    <div class="photo-placeholder">
+                        <span>♡</span>
+                        Tú y yo
+                    </div>
+                </div>
+                <div class="polaroid-caption">
+                    Mi coincidencia favorita.
+                </div>
+            </div>
+
+            <div class="polaroid">
+                <div class="photo-area">
+                    <img data-foto="foto13" alt="Nuestro recuerdo 13">
+                    <div class="photo-placeholder">
+                        <span>♡</span>
+                        Sueños compartidos
+                    </div>
+                </div>
+                <div class="polaroid-caption">
+                    Quiero cumplirlos a tu lado.
+                </div>
+            </div>
+
+            <div class="polaroid">
+                <div class="photo-area">
+                    <img data-foto="foto14" alt="Nuestro recuerdo 14">
+                    <div class="photo-placeholder">
+                        <span>♡</span>
+                        Por siempre en mi corazón
+                    </div>
+                </div>
+                <div class="polaroid-caption">
+                    Y esto apenas comienza.
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- LINEA DEL TIEMPO -->
+<section class="counter-section">
+    <div class="container">
+        <h2 class="section-title">Nuestra pequeña historia</h2>
+
+        <p class="section-subtitle">
+            No necesitamos estar cerca para construir algo hermoso.
+        </p>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <div class="timeline-date">08 DE OCTUBRE DE 2026</div>
+                <div class="timeline-title">El inicio de nosotros</div>
+                <p class="timeline-text">
+                    El día en que comenzó nuestra historia.
+                    Quizá no sabíamos todo lo que vendría,
+                    pero hoy me alegra que nos hayamos encontrado.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-date">NUESTROS PRIMEROS DÍAS</div>
+                <div class="timeline-title">Aprendiendo a estar presentes</div>
+                <p class="timeline-text">
+                    Mensajes, llamadas, risas y conversaciones
+                    que hacen que la distancia pese un poquito menos.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-date">HOY</div>
+                <div class="timeline-title">Dos meses eligiéndonos</div>
+                <p class="timeline-text">
+                    Dos meses de una historia que quiero seguir escribiendo
+                    contigo, con paciencia, confianza y mucho amor.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-date">NUESTRO FUTURO</div>
+                <div class="timeline-title">El abrazo que tanto esperamos</div>
+                <p class="timeline-text">
+                    Llegará el día en que ya no tendremos que despedirnos
+                    a través de una pantalla y podremos disfrutar
+                    de cada momento estando juntos.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CARTA -->
+<section class="letter-section">
+    <div class="container">
+        <div class="roses"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#rosa"/></svg><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#rosa"/></svg><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#rosa"/></svg></div>
+        <h2 class="section-title">Unas palabras para ti</h2>
+
+        <p class="section-subtitle">
+            Algo que quiero que sepas, hoy y siempre.
+        </p>
+
+        <div class="letter">
+            <div class="letter-heading">Mi amor...</div>
+
+            <p>
+                Hoy cumplimos dos meses y, aunque quisiera tenerte
+                frente a mí para mirarte a los ojos y darte un abrazo
+                enorme, quiero aprovechar estas palabras para recordarte
+                lo importante que eres para mí.
+            </p>
+
+            <p>
+                Sé que una relación a distancia no siempre es sencilla.
+                Hay días en los que quisiera que los kilómetros
+                desaparecieran, que una llamada se convirtiera en un abrazo
+                y que no tuviéramos que despedirnos detrás de una pantalla.
+            </p>
+
+            <p>
+                Pero incluso en esos días, hay algo que tengo muy claro:
+                quiero seguir compartiendo mi tiempo contigo.
+                Porque no se trata solamente de estar en el mismo lugar,
+                sino de encontrar a alguien con quien valga la pena
+                esperar, confiar y construir algo bonito.
+            </p>
+
+            <p>
+                Me encanta saber que, a pesar de la distancia,
+                podemos hacernos sonreír, acompañarnos y formar parte
+                de nuestros días. Gracias por cada mensaje,
+                cada llamada, cada detalle y por hacerme sentir
+                que tengo a alguien tan especial en mi vida.
+            </p>
+
+            <p>
+                No quiero prometerte que todos los días serán perfectos,
+                pero sí quiero que sepas que deseo seguir eligiéndote,
+                cuidando lo que tenemos y haciendo que esta historia
+                valga cada kilómetro.
+            </p>
+
+            <p>
+                Espero con mucha ilusión el día en que ya no tengamos
+                que contar los kilómetros que nos separan,
+                sino los abrazos que nos hemos dado.
+                Mientras tanto, quiero que nunca dudes de lo mucho
+                que significas para mí.
+            </p>
+
+            <p>
+                Felices dos meses, mi amor.
+                Esto apenas comienza y todavía nos esperan
+                muchísimos momentos hermosos.
+            </p>
+
+            <div class="letter-signature">
+                Con todo mi amor, para ti ❤️
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FINAL -->
+<section class="final-section">
+    <div class="container">
+        <div class="final-heart">♥</div>
+
+        <div class="final-message">
+            Hasta que la distancia desaparezca...
+        </div>
+
+        <p class="final-description">
+            Quizá hoy nos separen kilómetros, pero algún día
+            despertaremos en el mismo lugar y todo este tiempo
+            de espera se convertirá en nuestro recuerdo favorito.
+
+            <br><br>
+
+            Hasta ese día, aquí seguiré, eligiéndote a ti.
+        </p>
+
+        <div class="roses"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#rosa"/></svg><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#rosa"/></svg><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#rosa"/></svg></div>
+
+        <h2 class="script gold" style="font-size:3rem;">
+            Te amo ❤️
+        </h2>
+    </div>
+</section>
+
+<footer>
+    HECHO CON AMOR · NUESTRA HISTORIA · 2026
+</footer>
+
+<script>
+/* ===================================
+   CONTADOR
+=================================== */
+
+const startDate = new Date(2026, 9, 8, 0, 0, 0);
+
+function updateCounter() {
+    const now = new Date();
+    let difference = Math.max(0, now - startDate);
+
+    const days = Math.floor(difference / 86400000);
+    const hours = Math.floor((difference % 86400000) / 3600000);
+    const minutes = Math.floor((difference % 3600000) / 60000);
+    const seconds = Math.floor((difference % 60000) / 1000);
+
+    document.getElementById("days").textContent = days;
+    document.getElementById("hours").textContent = String(hours).padStart(2, "0");
+    document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
+    document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
+}
+
+updateCounter();
+setInterval(updateCounter, 1000);
+
+
+/* ===================================
+   FOTOS (carpeta "fotos")
+=================================== */
+function cargarFoto(img) {
+    const tipos = ["jpg", "jpeg", "png", "webp", "JPG", "JPEG", "PNG"];
+    let i = 0;
+    img.decoding = "async";
+    img.onload = () => {
+        img.style.display = "block";
+    };
+    img.onerror = () => {
+        if (i < tipos.length) img.src = "fotos/" + img.dataset.foto + "." + tipos[i++];
+    };
+    img.onerror();
+}
+
+const fotos = document.querySelectorAll("img[data-foto]");
+if ("IntersectionObserver" in window) {
+    const observador = new IntersectionObserver(entradas => {
+        entradas.forEach(e => {
+            if (!e.isIntersecting) return;
+            observador.unobserve(e.target);
+            cargarFoto(e.target.querySelector("img[data-foto]"));
+        });
+    }, { rootMargin: "400px" });
+    fotos.forEach(img => observador.observe(img.parentElement));
+} else {
+    fotos.forEach(cargarFoto);
+}
+
+/* ===================================
+   TOCADISCOS (carpeta "musica")
+=================================== */
+const audio = document.getElementById("audio");
+const player = document.getElementById("player");
+const disc = document.getElementById("disc");
+const playBtn = document.getElementById("playBtn");
+const bar = document.getElementById("bar");
+const musicStatus = document.getElementById("musicStatus");
+const time = t => Math.floor(t / 60) + ":" + String(Math.floor(t % 60)).padStart(2, "0");
+
+function play() {
+    audio.play().catch(() => {
+        musicStatus.textContent = "No se pudo reproducir. Revisa que exista musica/cancion.mp3";
+    });
+}
+function toggle() { audio.paused ? play() : audio.pause(); }
+playBtn.addEventListener("click", toggle);
+disc.addEventListener("click", toggle);
+disc.addEventListener("keydown", e => {
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); }
+});
+audio.addEventListener("play", () => {
+    player.classList.add("playing");
+    playBtn.textContent = "Ⅱ Pausar";
+    musicStatus.textContent = "Sonando para ti ♥";
+});
+audio.addEventListener("pause", () => {
+    player.classList.remove("playing");
+    playBtn.textContent = "▶ Reproducir";
+    musicStatus.textContent = "Toca el disco para escucharla.";
+});
+audio.addEventListener("loadedmetadata", () => total.textContent = time(audio.duration));
+audio.addEventListener("timeupdate", () => {
+    now.textContent = time(audio.currentTime);
+    if (audio.duration) {
+        bar.value = audio.currentTime / audio.duration * 1000;
+        total.textContent = time(audio.duration);
+    }
+});
+bar.addEventListener("input", () => {
+    if (audio.duration) audio.currentTime = bar.value / 1000 * audio.duration;
+});
+
+document.getElementById("openBtn").addEventListener("click", () => {
+    document.getElementById("intro").classList.add("hide");
+    document.body.classList.remove("locked");
+    play();
+});
+
+/* ===================================
+   CORAZONES FLOTANTES
+=================================== */
+
+function createHeart() {
+    if (document.hidden) return;
+
+    const heart = document.createElement("div");
+
+    heart.className = "floating-heart";
+    heart.textContent = ["♥", "♡", "❀"][Math.floor(Math.random() * 3)];
+
+    heart.style.left = Math.random() * 90 + "vw";
+    heart.style.fontSize = (12 + Math.random() * 20) + "px";
+    heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 10000);
+}
+
+setInterval(createHeart, window.innerWidth < 750 ? 2400 : 1400);
+
+
+</script>
+
+</body>
+</html>
